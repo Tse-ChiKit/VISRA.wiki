@@ -1,4 +1,4 @@
 Welcome to the VISRA wiki!
 
 # Preview
-![](http://drive.google.com/file/d/0B8deJ4hf8JbfVU5HVXBjeXB1c2M/view?usp=sharing)
+[![Search_Screen.png](https://s10.postimg.org/dnoxse555/23_C8_tmp.png)](https://postimg.org/image/e0gbyknet/)
